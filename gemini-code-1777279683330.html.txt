@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nabz.yt | Creator Hub</title>
+  <style>
+    :root {
+      --primary: #38bdf8;
+      --bg-dark: #020617;
+      --bg-card: #0f172a;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Modern Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 10%;
+      background: rgba(2, 6, 23, 0.8);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      background: radial-gradient(circle at center, #1e293b 0%, #020617 100%);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      margin-bottom: 1rem;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 900;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin-bottom: 2rem;
+    }
+
+    /* Buttons */
+    .btn {
+      padding: 14px 32px;
+      background: var(--accent-gradient);
+      color: white;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: inline-block;
+      box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(56, 189, 248, 0.5);
+    }
+
+    /* Content Sections */
+    .section {
+      padding: 100px 10%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--bg-card);
+      padding: 40px;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    /* Video Container */
+    .video-container {
+      position: relative;
+      width: 100%;
+      max-width: 800px;
+      margin: 40px auto;
+      aspect-ratio: 16 / 9; /* Modern responsive ratio */
+    }
+
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border-radius: 16px;
+      border: 2px solid rgba(56, 189, 248, 0.2);
+    }
+
+    /* Contact Section */
+    #contact .email-box {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      display: inline-block;
+      margin-top: 20px;
+      border: 1px dashed var(--primary);
+    }
+
+    #contact a {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .section { padding: 60px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">NABZ.YT</div>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#youtube">YouTube</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Level Up Your Feed</h1>
+  <p>Pushing the boundaries of digital content and creativity. Welcome to my official hub.</p>
+  <a href="#youtube" class="btn">Watch Latest Video</a>
+</div>
+
+<div class="section" id="about">
+  <div class="card">
+    <h2>The Mission</h2>
+    <p style="text-align: center; font-size: 1.1rem; color: var(--text-muted);">
+      I'm dedicated to creating high-quality, engaging content for my community. 
+      This platform serves as a central point for all my creative projects and video uploads.
+    </p>
+  </div>
+</div>
+
+<div class="section" id="youtube">
+  <h2 style="margin-bottom: 0;">Featured Content</h2>
+  <p style="text-align: center; color: var(--text-muted);">Check out my latest YouTube Short</p>
+  
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/1gWEQoMx5MI" 
+            title="YouTube video player" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen></iframe>
+  </div>
+  
+  <div style="text-align: center;">
+    <a class="btn" href="https://www.youtube.com/@Nabz-u2c" target="_blank">Subscribe to Channel</a>
+  </div>
+</div>
+
+<div class="section" id="contact" style="text-align: center;">
+  <h2>Get In Touch</h2>
+  <p>Interested in collaborating or just want to say hi?</p>
+  <div class="email-box">
+    <a href="mailto:n.jaffery2008@gmail.com">n.jaffery2008@gmail.com</a>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 Nabz.yt &bull; Designed for the Future
+</footer>
+
+</body>
+</html>
